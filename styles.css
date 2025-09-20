@@ -1,0 +1,40 @@
+/* Siga as orientações no arquivo README para concluir o exercício */
+
+.container {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: rgb(122, 249, 122);
+}
+
+.cabecalho {
+    background-color: #005007;
+    text-align: center;
+}
+
+.titulo {
+    font-size: 32px;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+
+.conteudo p{
+    color: #E4005A;
+    font-size: 42px;
+}
+
+.subtitulo {
+    color: rgb(255, 255, 255);
+}
+
+.conteudo {
+    background-color: rgb(178, 178, 255);
+}
+
+.conteudo h1, p {
+    color: yellow;
+}
+
+.cabecalho p:last-child {
+    font-style: underline;
+    color: purple;
+}
